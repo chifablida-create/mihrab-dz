@@ -1,0 +1,6 @@
+{
+  "name": "محراب DZ",
+  "description": "مواقيت الصلاة في الجزائر بتحديد GPS حقيقي، بوصلة القبلة، والمصحف الشريف مع قارئ صوتي وصعود تلقائي للنص أثناء التلاوة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
